@@ -1,0 +1,10 @@
+{
+  "contracts": [
+    {
+      "name": "FreshBadges24dd",
+      "args": {
+        "owner_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
